@@ -125,8 +125,40 @@ nav>button:hover {
     align-self: center;
 }
 /*About us*/
+ul {
+    list-style: none;
+}
 .about-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    height: 100%;
     display: flex;
     flex-direction: column;
     gap: 2rem;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    align-items: center;
+    color: var(--txt-clr);
+}
+.about-container h2, .about-container>h1 {
+    color: var(--btn-hvr-clr);
+}
+.about-container>h1 {
+    font-size: 3rem;
+}
+.story-container, .timings-contianer, .philosophy-container, .contact-container{
+    background-color: var(--card-bg);
+    backdrop-filter: blur(16px);
+    width: 60%;
+    padding: 1rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255 0.3);
+}
+/*footer*/
+footer{
+    color: var(--txt-clr);
+    background-color: var(--hdr-bg-clr);
+    border-top:2px solid #C89B3C;
+    padding: 2rem;
 }
